@@ -1,0 +1,11 @@
+# Do not commit API keys or secrets
+.env
+.env.local
+*.env
+
+venv/
+__pycache__/
+*.pyc
+.idea/
+.pytest_cache/
+*.db

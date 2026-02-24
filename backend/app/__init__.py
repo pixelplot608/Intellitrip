@@ -1,0 +1,1 @@
+# IntelliTrip Backend Application
